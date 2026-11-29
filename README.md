@@ -5,9 +5,11 @@
 ![Platform](https://img.shields.io/badge/platform-Android-3DDC84?logo=android)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+**English** | [Türkçe](README.tr.md)
+
 An offline-first personal finance app for Android: accounts, budgets, debts, recurring transactions and an investment portfolio in one place. All financial data stays on the device. The app goes online only when you ask it to refresh portfolio prices from public market sources.
 
-> **Status:** v1.0.0. Feature-complete for personal use, CI green. [Türkçe açıklama aşağıda.](#türkçe)
+> **Status:** v1.0.0. Feature-complete for personal use, CI green.
 
 <!-- Screenshots: add when available (use demo data, never real balances)
 <p>
@@ -96,11 +98,3 @@ On Windows PowerShell use `.\gradlew.bat` instead of `./gradlew`. You can also o
 ## License
 
 [MIT](LICENSE).
-
----
-
-## Türkçe
-
-**Kesem**, Android için çevrimdışı öncelikli bir kişisel finans uygulaması. Hesapları, kredi kartı ve taksitleri, aylık bütçeleri, düzenli işlemleri, borç/alacak defterini ve 7 varlık türünde yatırım portföyünü tek yerde takip eder. Tüm veriler cihazda kalır. İnternete yalnızca portföy fiyatlarını yenilemek istediğinde, halka açık kaynaklardan (Truncgil, TCMB, Yahoo Finance, Binance, TEFAS) bağlanır. PIN ve biyometrik kilit, JSON yedekleme ve CSV dışa aktarma da var.
-
-Kotlin, Jetpack Compose (Material 3) ve Room ile MVVM mimarisinde yazıldı. Mimariyi, özellik kapsamını ve testleri ben yürüttüm. Kodun önemli bir kısmını yapay zekâ kodlama ajanı Google Antigravity ile birlikte yazdım. Ayrıntılar için yukarıdaki İngilizce bölümlere bakabilirsin.
